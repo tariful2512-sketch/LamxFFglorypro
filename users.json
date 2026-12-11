@@ -1,0 +1,23 @@
+{
+  "admin": {
+    "password": "4511597058a575cfe29e0516aaf1106d3fe715956cecad2a0f450a59874f93af",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796961103.0807974
+  },
+  "lamlam": {
+    "password": "9bd5758f89dfd97037df5a97c73a63ef311c1d7d91db067835534c9accc0ea7e",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1796961103.130855
+  },
+  "lamlamlam": {
+    "password": "9bd5758f89dfd97037df5a97c73a63ef311c1d7d91db067835534c9accc0ea7e",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1796962414.0738304
+  }
+}
